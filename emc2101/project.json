@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "board": "sim-feather",
+  "source": "main.c",
+  "devices": {
+    "emc2101": "0.1.0"
+  },
+  "pins": [],
+  "requires": [
+    "CVM_I2C_READ"
+  ],
+  "trace": null,
+  "build": {
+    "libraries": [],
+    "sources": [
+      "emc2101.c"
+    ],
+    "headers": [
+      "emc2101.h"
+    ]
+  }
+}

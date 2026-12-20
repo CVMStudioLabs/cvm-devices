@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "board": "sim-pico2",
+  "source": "main.c",
+  "devices": {
+    "tmp102": "0.1.0"
+  },
+  "pins": [],
+  "requires": [
+    "CVM_I2C_RECEIVE"
+  ],
+  "trace": null,
+  "build": {
+    "libraries": [],
+    "sources": [
+      "tmp102.c"
+    ],
+    "headers": [
+      "tmp102.h"
+    ]
+  }
+}

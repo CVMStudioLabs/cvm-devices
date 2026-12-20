@@ -1,0 +1,7 @@
+{
+  "schema": 1,
+  "kind": "device",
+  "id": "ssd1306",
+  "version": "0.1.0",
+  "name": "SSD1306 monochrome OLED (128 x 64, page mode)"
+}
