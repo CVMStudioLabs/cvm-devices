@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "board": "sim-pico2",
+  "source": "main.c",
+  "devices": {
+    "ssd1306": "0.1.0"
+  },
+  "pins": [],
+  "requires": [
+    "CVM_I2C_SEND"
+  ],
+  "trace": null,
+  "build": {
+    "libraries": [],
+    "sources": [
+      "ssd1306.c"
+    ],
+    "headers": [
+      "ssd1306.h"
+    ]
+  },
+  "oled_address": 61
+}

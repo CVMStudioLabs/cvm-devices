@@ -1,0 +1,7 @@
+{
+  "schema": 1,
+  "kind": "device",
+  "id": "tmp102",
+  "version": "0.1.0",
+  "name": "Texas Instruments TMP102"
+}

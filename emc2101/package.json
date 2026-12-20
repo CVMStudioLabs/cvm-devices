@@ -1,0 +1,7 @@
+{
+  "schema": 1,
+  "kind": "device",
+  "id": "emc2101",
+  "version": "0.1.0",
+  "name": "EMC2101 internal temperature"
+}
